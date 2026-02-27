@@ -80,10 +80,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final theme = themeProvider.currentTheme;
     
     return Scaffold(
-      backgroundColor: theme.surfaceColor,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
-        backgroundColor: theme.surfaceColor,
-        elevation: 0,
+        backgroundColor: Colors.transparent,
         title: Row(
           children: [
             Container(
